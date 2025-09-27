@@ -1,0 +1,14 @@
+/home/stewie/dev/LeetCode/HGTconverter/obj/Debug/net8.0/HGTconverter.GeneratedMSBuildEditorConfig.editorconfig
+/home/stewie/dev/LeetCode/HGTconverter/obj/Debug/net8.0/HGTconverter.AssemblyInfoInputs.cache
+/home/stewie/dev/LeetCode/HGTconverter/obj/Debug/net8.0/HGTconverter.AssemblyInfo.cs
+/home/stewie/dev/LeetCode/HGTconverter/obj/Debug/net8.0/HGTconverter.csproj.CoreCompileInputs.cache
+/home/stewie/dev/LeetCode/HGTconverter/bin/Debug/net8.0/HGTconverter
+/home/stewie/dev/LeetCode/HGTconverter/bin/Debug/net8.0/HGTconverter.deps.json
+/home/stewie/dev/LeetCode/HGTconverter/bin/Debug/net8.0/HGTconverter.runtimeconfig.json
+/home/stewie/dev/LeetCode/HGTconverter/bin/Debug/net8.0/HGTconverter.dll
+/home/stewie/dev/LeetCode/HGTconverter/bin/Debug/net8.0/HGTconverter.pdb
+/home/stewie/dev/LeetCode/HGTconverter/obj/Debug/net8.0/HGTconverter.dll
+/home/stewie/dev/LeetCode/HGTconverter/obj/Debug/net8.0/refint/HGTconverter.dll
+/home/stewie/dev/LeetCode/HGTconverter/obj/Debug/net8.0/HGTconverter.pdb
+/home/stewie/dev/LeetCode/HGTconverter/obj/Debug/net8.0/HGTconverter.genruntimeconfig.cache
+/home/stewie/dev/LeetCode/HGTconverter/obj/Debug/net8.0/ref/HGTconverter.dll
